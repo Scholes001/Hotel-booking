@@ -1,17 +1,26 @@
-# hotel_booking_application
+# Hotel Booking Application
 
-A new Flutter project.
+## About the Project
+The Hotel Booking Application is a mobile application developed using Flutter and Firebase to simplify hotel discovery and booking. It allows users to explore hotels, view available accommodation, and manage their bookings.
+
+## Features
+- User registration and login.
+- Hotel discovery and search.
+- Hotel details and room selection.
+- Hotel owner booking management.
+- User wallet interface.
+- Payment integration with Stripe.
+- Firebase backend integration.
+
+## Technologies Used
+- Flutter
+- Dart
+- Firebase
+- Stripe
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone this repository.
+2. Navigate to the project directory.
+3. Run `flutter pub get` to install dependencies.
+4. Configure Firebase and Stripe.
+5. Run `flutter run` to launch the application.
